@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "Arcane Chronicles – Grimoire",
+  "short_name": "Arcane",
+  "description": "Lokales D&D-2024-Regelarchiv und Kampagnenbegleiter",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#251f2b",
+  "theme_color": "#251f2b",
+  "icons":[
+    {"src":"icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+  ]
+}
